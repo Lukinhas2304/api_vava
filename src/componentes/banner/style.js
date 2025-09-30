@@ -1,0 +1,19 @@
+import { StyleSheet } from "react-native";
+
+const styles = StyleSheet.create({
+    imageBanner: {
+        width: 800,
+        height: 400,
+        marginTop: 15,
+        borderRadius: 10
+    },
+    
+    textBanner: {
+        fontSize: 30,
+        color: "white",
+        marginTop: 15,
+        fontWeight: 'bold'
+    },
+})
+
+export default styles;
